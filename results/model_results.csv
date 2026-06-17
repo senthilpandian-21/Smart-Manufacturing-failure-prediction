@@ -1,0 +1,7 @@
+Model,Accuracy
+Random Forest,0.984
+Decision Tree,0.9785
+Logistic Regression,0.973
+Gradient Boosting,0.983
+AdaBoost,0.976
+XGBoost,0.985
